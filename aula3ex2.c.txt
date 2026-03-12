@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main() {
+    float nota;
+    printf ("Digite sua nota: ");
+    scanf ("%f", &nota);
+    
+    if (nota >= 6.0) {
+        printf ("aprovado!");
+    }
+    if (nota < 6.0) {
+        printf ("reprovado :(");
+    }
+    
+    return 0;
+}
