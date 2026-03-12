@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main() {
+    int x, y;
+    
+    printf ("Digite o primeiro numero inteiro: ");
+    scanf ("%d", &x);
+    printf ("Digite o segundo numero inteiro: ");
+    scanf ("%d", &y);
+    
+    if ( x == y ) {
+        printf ("\n%d é igual %d\n", x, y);
+    }
+    else {
+        printf ("\n%d é diferente de %d\n", x, y);
+    }
+    
+    return 0;
+}
